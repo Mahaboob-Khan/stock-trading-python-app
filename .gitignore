@@ -1,3 +1,4 @@
 pythonenv/
 .env
 tickers.csv
+__pycache__/
